@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Confrontations with Doctrine landing page with links to Naked Bible 419, Confronting Reconfiguration, Naked Bible 420, and Confronting Halstead.">
+<title>Confrontations with Doctrine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --parchment: #f4ecd8;
+    --ink: #2a2118;
+    --gold: #b8973a;
+    --gold-dim: #8a7129;
+    --border: #d9cba8;
+    --card-bg: #fdfbf5;
+    --card-bg-hover: #f9f3e4;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--parchment);
+    color: var(--ink);
+    font-family: 'EB Garamond', serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 3.5rem 1.25rem 4rem;
+  }
+
+  .page {
+    width: 100%;
+    max-width: 54rem;
+  }
+
+  .door-mark {
+    font-family: 'Cinzel', serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-dim);
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 0.65rem;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #4a3f2c;
+    font-style: italic;
+    max-width: 38rem;
+    margin: 0 auto 2.4rem;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+  }
+
+  .card {
+    display: block;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 4px;
+    padding: 1rem 1.1rem;
+    min-height: 12rem;
+    transition: background 0.15s ease, transform 0.1s ease;
+  }
+
+  .card:hover {
+    background: var(--card-bg-hover);
+    transform: translateX(2px);
+  }
+
+  .label {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .desc {
+    display: block;
+    color: #5c5036;
+    font-size: 0.96rem;
+    line-height: 1.45;
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    text-align: center;
+    color: var(--gold-dim);
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 760px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+
+    .card {
+      min-height: 0;
+    }
+  }
+</style>
+</head>
+<body>
+
+<main class="page">
+  <div class="door-mark">Confrontations with Doctrine</div>
+  <h1>Confrontations with Doctrine</h1>
+  <p class="subtitle">Targeted engagements with major thesis claims, placed side by side with confrontation responses.</p>
+
+  <section class="grid" aria-label="Confrontations with Doctrine cards">
+    <a class="card" href="Naked_Bible_419_Romans_1-3.html">
+      <span class="label">Naked Bible 419</span>
+      <span class="desc">Faith, Faithfulness, and Torah Reconfigured - Notes on Naked Bible Podcast Episode 419 (Paul's Use of the Old Testament: Romans 1-3) with Dr. Matt Halstead</span>
+    </a>
+
+    <a class="card" href="Confronting_the_Reconfiguration_Thesis_Romans_1-3.html">
+      <span class="label">Confronting Reconfiguration</span>
+      <span class="desc">This is not a disagreement over whether Paul honored the Old Testament, but over where meaning is located: stable lexical sense or a controlling story.</span>
+    </a>
+
+    <a class="card" href="Naked_Bible_420_Romans_4.html">
+      <span class="label">Naked Bible 420</span>
+      <span class="desc">Abraham, Faith, and the Storied Hermeneutic - Notes on Naked Bible Podcast Episode 420 (Paul's Use of the Old Testament: Romans 4) with Dr. Matt Halstead</span>
+    </a>
+
+    <a class="card" href="Confronting_Halstead_Romans_4.html">
+      <span class="label">Confronting Halstead</span>
+      <span class="desc">Romans 4:17 is contested over whether death language primes resurrection, or instead names a more specific condition in the argument.</span>
+    </a>
+  </section>
+
+  <footer>JohnDavid Wilbourn</footer>
+</main>
+
+</body>
+</html>
